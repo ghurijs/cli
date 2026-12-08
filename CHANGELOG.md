@@ -1,11 +1,14 @@
 # Changelog
 
-## Unreleased
+## 0.1.0-alpha.9
 
 - Hono 5: the `hono` peer and dev dependency is now `^5.0.0`, and `engines.node` is `>=22.12` (Hono 5 needs it). Apps
   must upgrade `hono` with this release.
 - `startproject` writes `hono` `^5.0.0`, `@hono/node-server` `^2.1.11` and `engines.node` `>=22.12`; the project
   `AGENTS.md` says the project is on Hono 5 (`c.req.json<T>()` returns `unknown` without a type argument).
+- New projects require the Hono 5 releases of every Ghuri package (`src/versions.ts`: core 0.1.0-alpha.6,
+  orm 0.1.0-alpha.12, admin 0.1.0-alpha.6, auth 0.1.0-alpha.5, rest 0.1.0-alpha.5, graphql 0.1.0-alpha.5, storage
+  0.1.0-alpha.2, tasks 0.1.0-alpha.2).
 
 ## 0.1.0-alpha.8
 
