@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Hono 5: the `hono` peer and dev dependency is now `^5.0.0`, and `engines.node` is `>=22.12` (Hono 5 needs it). Apps
+  must upgrade `hono` with this release.
+- `startproject` writes `hono` `^5.0.0`, `@hono/node-server` `^2.1.11` and `engines.node` `>=22.12`; the project
+  `AGENTS.md` says the project is on Hono 5 (`c.req.json<T>()` returns `unknown` without a type argument).
+
 ## 0.1.0-alpha.8
 
 - New projects require `@ghuri/orm` 0.1.0-alpha.6 (cascading deletes with `SET_NULL` links on D1).
