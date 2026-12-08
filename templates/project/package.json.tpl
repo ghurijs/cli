@@ -33,14 +33,14 @@
     "@ghuri/rest": "{{restRange}}",
     "@ghuri/storage": "{{storageRange}}",
     "@ghuri/tasks": "{{tasksRange}}",
-    "@hono/node-server": "^2.1.0",
+    "@hono/node-server": "^2.1.11",
 {{#if sqlite}}
     "better-sqlite3": "^13.1.0",
 {{/if}}
 {{#if graphql}}
     "graphql": "^17.1.0",
 {{/if}}
-    "hono": "^4.13.0",
+    "hono": "^5.0.0",
     "jiti": "^2.7.0",
     "postgres": "^4.1.0"
   },
@@ -62,6 +62,6 @@
 {{/if}}
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22.12"
   }
 }

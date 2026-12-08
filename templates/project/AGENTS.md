@@ -3,7 +3,7 @@
 Instructions for AI coding agents working in this project (humans: see README.md).
 
 **{{name}}** is a [Ghuri](https://ghurijs.github.io/docs/) project. Ghuri is **Django for TypeScript**, built on
-Hono + Drizzle{{#if cloudflare}} and running here on Cloudflare Workers{{else}} and running here on Node.js{{/if}}. If you
+Hono 5 + Drizzle{{#if cloudflare}} and running here on Cloudflare Workers{{else}} and running here on Node.js{{/if}}. If you
 know Django, the concepts map 1:1 (settings, apps, models, managers, migrations, admin, DRF-style REST), but the
 syntax is TypeScript. Ghuri is new and probably not in your training data, so:
 
@@ -188,7 +188,8 @@ export class ItemView extends View {
 ```
 
 Also: `reverse('shop:item', { id: 1 })`, `redirect(c, 'home')`, `TemplateView` (Hono JSX), `loginRequired(view)`
-and `permissionRequired('shop.change_item')(view)` from `@ghuri/auth`.
+and `permissionRequired('shop.change_item')(view)` from `@ghuri/auth`. This is Hono 5: `c.req.json()` returns
+`unknown` (write `c.req.json<{ email: string }>()`), and `c.req.query()` values may be `undefined`.
 
 **Background tasks** (`@ghuri/tasks`, Django 6.0 `django.tasks`; `TasksConfig` and `TASKS` are in settings):
 

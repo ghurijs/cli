@@ -1,6 +1,6 @@
 {
   "name": "@ghuri/cli",
-  "version": "0.1.0-alpha.8",
+  "version": "0.1.0-alpha.9",
   "description": "The ghuri command-line tool: startproject, startapp, runserver, migrate and more",
   "type": "module",
   "license": "MIT",
@@ -43,7 +43,7 @@
     "LICENSE"
   ],
   "engines": {
-    "node": ">=20"
+    "node": ">=22.12"
   },
   "scripts": {
     "build": "tsup",
@@ -62,7 +62,7 @@
     "picocolors": "^1.1.1"
   },
   "peerDependencies": {
-    "hono": "^4.13.0",
+    "hono": "^5.0.0",
     "wrangler": "^4.160.0"
   },
   "devDependencies": {
@@ -71,7 +71,7 @@
     "vitest": "^5.1.0",
     "@biomejs/biome": "^2.6.6",
     "@types/node": "^24.0.0",
-    "hono": "^4.13.0",
+    "hono": "^5.0.0",
     "wrangler": "^4.160.0",
     "better-sqlite3": "^13.1.1",
     "@cloudflare/workers-types": "^5.20261110.0",
