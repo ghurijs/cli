@@ -1,9 +1,11 @@
 # Changelog
 
-## Unreleased
+## 0.1.0-alpha.10
 
 - New projects set Smart Placement in `wrangler.jsonc` (`"placement": { "mode": "smart" }`: the Worker runs near its
   database), `minify` and `upload_source_maps`. Existing projects can add the three lines.
+- New projects require `@ghuri/auth` 0.1.0-alpha.6 (token and JWT login follow the configured throttles, password hashes
+  stay out of logs and JSON) and `@ghuri/orm` 0.1.0-alpha.13 (grouping and ordering by date transforms).
 
 ## 0.1.0-alpha.9
 
