@@ -73,6 +73,8 @@ describe('startProject (d1)', () => {
 
   it('renders wrangler.jsonc with nodejs_compat and DB/MEDIA bindings', () => {
     const cfg = parseJsonc(read(dir, 'wrangler.jsonc'))
+    expect(cfg.placement).toEqual({ mode: 'smart' })
+    expect([cfg.minify, cfg.upload_source_maps]).toEqual([true, true])
     expect(cfg.name).toBe('my-site')
     expect(cfg.main).toBe('src/index.ts')
     expect(cfg.compatibility_flags).toContain('nodejs_compat')

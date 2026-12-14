@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- New projects set Smart Placement in `wrangler.jsonc` (`"placement": { "mode": "smart" }`: the Worker runs near its
+  database), `minify` and `upload_source_maps`. Existing projects can add the three lines.
+
 ## 0.1.0-alpha.9
 
 - Hono 5: the `hono` peer and dev dependency is now `^5.0.0`, and `engines.node` is `>=22.12` (Hono 5 needs it). Apps
