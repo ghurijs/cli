@@ -8,11 +8,11 @@
 /** Minimum version per Ghuri package written by `startproject` (rendered as `^<version>`). */
 export const GHURI_PACKAGE_VERSIONS = {
   '@ghuri/admin': '0.1.0-alpha.6',
-  '@ghuri/auth': '0.1.0-alpha.5',
-  '@ghuri/cli': '0.1.0-alpha.9',
+  '@ghuri/auth': '0.1.0-alpha.6',
+  '@ghuri/cli': '0.1.0-alpha.10',
   '@ghuri/core': '0.1.0-alpha.6',
   '@ghuri/graphql': '0.1.0-alpha.5',
-  '@ghuri/orm': '0.1.0-alpha.12',
+  '@ghuri/orm': '0.1.0-alpha.13',
   '@ghuri/rest': '0.1.0-alpha.5',
   '@ghuri/storage': '0.1.0-alpha.2',
   '@ghuri/tasks': '0.1.0-alpha.2',
