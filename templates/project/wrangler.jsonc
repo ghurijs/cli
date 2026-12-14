@@ -9,6 +9,12 @@
   // Ghuri needs Node.js APIs on Workers (AsyncLocalStorage, Buffer, …).
   "compatibility_flags": ["nodejs_compat"],
   "observability": { "enabled": true },
+  // Run the Worker near its database instead of near each visitor: a request usually makes several queries, and every
+  // one is a round trip. It takes effect after some traffic. Delete it for an app that rarely queries.
+  "placement": { "mode": "smart" },
+  // A smaller upload; stack traces stay readable through the uploaded source maps.
+  "minify": true,
+  "upload_source_maps": true,
 
 {{#if d1}}
   // D1 database used by d1('DB') in src/settings.ts.
