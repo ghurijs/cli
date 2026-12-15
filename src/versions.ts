@@ -9,11 +9,11 @@
 export const GHURI_PACKAGE_VERSIONS = {
   '@ghuri/admin': '0.1.0-alpha.6',
   '@ghuri/auth': '0.1.0-alpha.6',
-  '@ghuri/cli': '0.1.0-alpha.10',
+  '@ghuri/cli': '0.1.0-alpha.11',
   '@ghuri/core': '0.1.0-alpha.6',
   '@ghuri/graphql': '0.1.0-alpha.5',
-  '@ghuri/orm': '0.1.0-alpha.13',
-  '@ghuri/rest': '0.1.0-alpha.5',
+  '@ghuri/orm': '0.1.0-alpha.14',
+  '@ghuri/rest': '0.1.0-alpha.6',
   '@ghuri/storage': '0.1.0-alpha.2',
   '@ghuri/tasks': '0.1.0-alpha.2',
 } as const satisfies Record<string, string>

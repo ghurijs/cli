@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.0-alpha.11
+
+- New projects require `@ghuri/orm` 0.1.0-alpha.14 (exact 64-bit integers with `mode: 'bigint'` / `'string'`,
+  unbounded decimals, and a `DataError` instead of a silently rounded id past 2^53) and `@ghuri/rest` 0.1.0-alpha.6
+  (`BigIntegerField`, which `ModelSerializer` uses for those fields).
+
 ## 0.1.0-alpha.10
 
 - New projects set Smart Placement in `wrangler.jsonc` (`"placement": { "mode": "smart" }`: the Worker runs near its
